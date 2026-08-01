@@ -1,0 +1,6 @@
+{
+  "name": "Bé Giỏi Toán 10 - Học Toán Lớp 1",
+  "description": "Ứng dụng học và luyện tập cộng trừ trong phạm vi 10 sinh động, tương tác vui nhộn cho bé chuẩn bị vào lớp 1, kèm chế độ ngoại tuyến và báo cáo cho phụ huynh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
